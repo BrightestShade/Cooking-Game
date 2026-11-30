@@ -27,7 +27,7 @@ public class CharacterSelectPlayer : MonoBehaviour
 
     private void UpdatePlayer()
     {
-        if (KitchenGameMultiplayer.Instance.IsPLayerIndexConnected(playerIndex))
+        if (KitchenGameMultiplayer.Instance.IsPlayerIndexConnected(playerIndex))
         {
             Show();
         }

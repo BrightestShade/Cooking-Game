@@ -852,6 +852,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player_1
       objectReference: {fileID: 0}
+    - target: {fileID: 8205819365253743002, guid: d3076ad13dcd8094da4167d560da2fe5, type: 3}
+      propertyPath: playerIndex
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1259,6 +1263,10 @@ PrefabInstance:
     - target: {fileID: 7379045370139253120, guid: d3076ad13dcd8094da4167d560da2fe5, type: 3}
       propertyPath: m_Name
       value: Player_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8205819365253743002, guid: d3076ad13dcd8094da4167d560da2fe5, type: 3}
+      propertyPath: playerIndex
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1767,6 +1775,10 @@ PrefabInstance:
     - target: {fileID: 7379045370139253120, guid: d3076ad13dcd8094da4167d560da2fe5, type: 3}
       propertyPath: m_Name
       value: Player_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8205819365253743002, guid: d3076ad13dcd8094da4167d560da2fe5, type: 3}
+      propertyPath: playerIndex
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
