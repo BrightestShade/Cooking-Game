@@ -16,8 +16,16 @@ public class KitchenGameMultiplayer : NetworkBehaviour
    [SerializeField] private KitchenObjectListSO kitchenObjectListSO;
 
     private NetworkList<PlayerData> playerDataNetworkList;
+
+
     private void Awake()
     {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
         Instance = this;
 
         DontDestroyOnLoad(gameObject);
@@ -28,7 +36,7 @@ public class KitchenGameMultiplayer : NetworkBehaviour
 
     private void PlayerDataNetworkList_OnListChanged(NetworkListEvent<PlayerData> changedEvent)
     {
-        OnPlayerDataNetworkListChanged.Invoke(this, EventArgs.Empty);
+        OnPlayerDataNetworkListChanged?.Invoke(this, EventArgs.Empty);
     }
 
     public void StartHost()
@@ -145,5 +153,10 @@ public class KitchenGameMultiplayer : NetworkBehaviour
     public bool IsPlayerIndexConnected(int playerIndex)
     {
         return playerIndex < playerDataNetworkList.Count;
+    }
+
+    public PlayerData GetPlayerDataFromPlayerIndex(int playerIndex)
+    {
+        return playerDataNetworkList[playerIndex];
     }
 }
