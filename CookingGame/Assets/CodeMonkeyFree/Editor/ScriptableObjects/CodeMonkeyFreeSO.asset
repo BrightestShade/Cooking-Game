@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentVersion: 1.01
   subtype: kitchenchaos
-  lastShownTimestamp: 1796064039
+  lastShownTimestamp: 1796301688
   lastUpdateResponse:
     version: 1.01
     versionUrl: https://unitycodemonkey.com
-  checkedLastUpdateTimestamp: 1796064039
+  checkedLastUpdateTimestamp: 1796301688
   lastQOTDResponse:
     questionId: 365
     questionText: 'What is the possible error in this code:
@@ -42,7 +42,7 @@ MonoBehaviour:
     answerC: 2 ticks at once
     answerD: 
     answerE: 
-  lastQotdTimestamp: 1796064039
+  lastQotdTimestamp: 1796301688
   lastDynamicHeaderResponse:
     topImageUrl: https://codemonkeyexternal.blob.core.windows.net/external/Misc/codeMonkeyEndOfSummerBundleOct26.png
     topText: Back for a limited time until the END OF SUMMER, 80% OFF all my Courses
@@ -50,11 +50,11 @@ MonoBehaviour:
     topLink: summerbundle
     bottomText: FREE Game Dev Insights every week straight to your inbox!
     bottomLink: gamedevreport
-  lastDynamicHeaderTimestamp: 1796064039
+  lastDynamicHeaderTimestamp: 1796301688
   websiteLatestMessage:
     text: <a href="https://cmonkey.co/freecourses">Check out all my FREE courses!
       Click here!</a>
-  websiteLatestMessageTimestamp: 1796064039
+  websiteLatestMessageTimestamp: 1796301688
   websiteLatestVideos:
     videos:
     - youTubeId: HneWznyXsSo
@@ -65,4 +65,4 @@ MonoBehaviour:
       title: Why AI Skills are a GAME CHANGER for your Assets!
     - youTubeId: XX99tMlUcZw
       title: My thoughts on AI Game Dev and the future of this channel.
-  websiteLatestVideosTimestamp: 1796064039
+  websiteLatestVideosTimestamp: 1796301688
