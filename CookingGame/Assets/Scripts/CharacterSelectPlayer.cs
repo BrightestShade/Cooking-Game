@@ -44,6 +44,11 @@ public class CharacterSelectPlayer : MonoBehaviour
         {
             KitchenGameMultiplayer.Instance.OnPlayerDataNetworkListChanged -= KitchenGameMultiplayer_OnPlayerDataNetworkListChanged;
         }
+
+        if (CharacterSelectReady.Instance != null)
+        {
+            CharacterSelectReady.Instance.OnReadyChanged -= CharacterSelectReady_OnReadyChanged;
+        }
     }
 
     private void KitchenGameMultiplayer_OnPlayerDataNetworkListChanged(object sender, EventArgs e)

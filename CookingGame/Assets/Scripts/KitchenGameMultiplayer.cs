@@ -18,9 +18,11 @@ public class KitchenGameMultiplayer : NetworkBehaviour
     [SerializeField] private List<Color> playerColorList;
     private NetworkList<PlayerData> playerDataNetworkList;
 
-
     private void Awake()
     {
+        playerDataNetworkList = new NetworkList<PlayerData>();
+        playerDataNetworkList.OnListChanged += PlayerDataNetworkList_OnListChanged;
+
         if (Instance != null && Instance != this)
         {
             Destroy(gameObject);
@@ -30,9 +32,6 @@ public class KitchenGameMultiplayer : NetworkBehaviour
         Instance = this;
 
         DontDestroyOnLoad(gameObject);
-
-        playerDataNetworkList = new NetworkList<PlayerData>();
-        playerDataNetworkList.OnListChanged += PlayerDataNetworkList_OnListChanged;
     }
 
     private void PlayerDataNetworkList_OnListChanged(NetworkListEvent<PlayerData> changedEvent)
@@ -50,13 +49,14 @@ public class KitchenGameMultiplayer : NetworkBehaviour
 
     private void NetworkManager_Server_OnClientDisconnectCallback(ulong clientId)
     {
-        for (int i=0; i < playerDataNetworkList.Count; i++)
+        for (int i = 0; i < playerDataNetworkList.Count; i++)
         {
             PlayerData playerData = playerDataNetworkList[i];
-            if(playerData.clientId == clientId)
+
+            if (playerData.clientId == clientId)
             {
-                //Dced 
                 playerDataNetworkList.RemoveAt(i);
+                break;
             }
         }
     }
@@ -262,6 +262,5 @@ public class KitchenGameMultiplayer : NetworkBehaviour
     public void KickPlayer(ulong clientId)
     {
         NetworkManager.Singleton.DisconnectClient(clientId);
-        NetworkManager_Server_OnClientDisconnectCallback(clientId);
     }
 }

@@ -1,5 +1,7 @@
+
 using UnityEngine;
 using UnityEngine.UI;
+
 public class CharacterColorSelectSingleUI : MonoBehaviour
 {
     [SerializeField] private int colorId;
@@ -17,10 +19,11 @@ public class CharacterColorSelectSingleUI : MonoBehaviour
     private void Start()
     {
         KitchenGameMultiplayer.Instance.OnPlayerDataNetworkListChanged += KitchenGameMultiplayer_OnPlayerDataNetworkListChanged;
+
         image.color = KitchenGameMultiplayer.Instance.GetPlayerColor(colorId);
+
         UpdateIsSelected();
     }
-
 
     private void KitchenGameMultiplayer_OnPlayerDataNetworkListChanged(object sender, System.EventArgs e)
     {
@@ -29,6 +32,8 @@ public class CharacterColorSelectSingleUI : MonoBehaviour
 
     private void UpdateIsSelected()
     {
+        if (selectedGameObject == null) return;
+
         if (KitchenGameMultiplayer.Instance.GetPlayerData().colorId == colorId)
         {
             selectedGameObject.SetActive(true);
@@ -36,7 +41,15 @@ public class CharacterColorSelectSingleUI : MonoBehaviour
         else
         {
             selectedGameObject.SetActive(false);
-
         }
     }
+
+    private void OnDestroy()
+    {
+        if (KitchenGameMultiplayer.Instance != null)
+        {
+            KitchenGameMultiplayer.Instance.OnPlayerDataNetworkListChanged -= KitchenGameMultiplayer_OnPlayerDataNetworkListChanged;
+        }
+    }
+
 }
