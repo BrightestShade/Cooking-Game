@@ -13,7 +13,7 @@ public class MainMenuUi : MonoBehaviour
         EventSystem.current.SetSelectedGameObject(playButton.gameObject);
         playButton.onClick.AddListener(() =>
         {
-            Loader.Load(Loader.Scene.GameScene);
+            Loader.Load(Loader.Scene.LobbyScene);
         });
 
         quitButton.onClick.AddListener(() =>

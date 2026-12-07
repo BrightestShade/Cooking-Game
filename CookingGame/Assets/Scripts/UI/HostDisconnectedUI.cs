@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.UI;
 using Unity.Netcode;
@@ -6,7 +5,14 @@ using Unity.Netcode;
 public class HostDisconnectedUI : MonoBehaviour
 {
     [SerializeField] private Button playAgainButton;
-    [SerializeField] private GameObject container;
+    
+    private void Awake()
+    {
+        playAgainButton.onClick.AddListener(() =>
+        {
+            Loader.Load(Loader.Scene.MainMenuScene);
+        });
+    }
 
     private void Start()
     {
@@ -15,13 +21,6 @@ public class HostDisconnectedUI : MonoBehaviour
         Hide();
     }
 
-    private void OnDestroy()
-    {
-        if (NetworkManager.Singleton != null)
-        {
-            NetworkManager.Singleton.OnClientDisconnectCallback -= NetworkManager_OnClientDisconnectCallback;
-        }
-    }
 
     private void NetworkManager_OnClientDisconnectCallback(ulong clientId)
     {
@@ -31,17 +30,26 @@ public class HostDisconnectedUI : MonoBehaviour
         if (!NetworkManager.Singleton.IsServer &&
             clientId == NetworkManager.Singleton.LocalClientId)
         {
+            // Host has disconnected or kicked this client
             Show();
         }
     }
 
     private void Show()
     {
-        container.SetActive(true);
+        gameObject.SetActive(true);
     }
 
     private void Hide()
     {
-        container.SetActive(false);
+        gameObject.SetActive(false);
+    }
+
+    private void OnDestroy()
+    {
+        if (NetworkManager.Singleton != null)
+        {
+            NetworkManager.Singleton.OnClientDisconnectCallback -= NetworkManager_OnClientDisconnectCallback;
+        }
     }
 }

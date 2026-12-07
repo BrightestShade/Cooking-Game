@@ -82,7 +82,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
-  GlobalObjectIdHash: 2170843797
+  GlobalObjectIdHash: 708085266
   InScenePlacedSourceGlobalObjectIdHash: 0
   m_InScenePlacedDisabledByDefault: 0
   DeferredDespawnTick: 0
@@ -124,6 +124,7 @@ MonoBehaviour:
   - {x: 2, y: 0, z: 0}
   - {x: -2, y: 0, z: -2}
   - {x: 2, y: 0, z: -2}
+  playerVisual: {fileID: 1235415071518182086}
 --- !u!114 &9042596966127049445
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -273,6 +274,17 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 2001954011082950619}
   m_SourcePrefab: {fileID: 100100000, guid: 1c5dda3c7cd3cf742afcade5419faeab, type: 3}
+--- !u!114 &1235415071518182086 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8098467638211873754, guid: 1c5dda3c7cd3cf742afcade5419faeab, type: 3}
+  m_PrefabInstance: {fileID: 7009459326248861980}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5548381083083861307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9538bdb443ae0a48b700e3262ee4574, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerVisual
 --- !u!4 &5548381083083861304 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3294758251327466532, guid: 1c5dda3c7cd3cf742afcade5419faeab, type: 3}
