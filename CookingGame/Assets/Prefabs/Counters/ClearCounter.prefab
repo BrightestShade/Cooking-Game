@@ -206,8 +206,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cabd8454fda12cc439008afbd3326d4f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClearCounter
-  kitchenObjectSO: {fileID: 11400000, guid: 323dfed464c973e4c9fc98826a744ddd, type: 2}
   counterTopPoint: {fileID: 29616903690676054}
+  kitchenObjectSO: {fileID: 11400000, guid: 323dfed464c973e4c9fc98826a744ddd, type: 2}
 --- !u!4 &3950502091214380378 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8055680600704271721, guid: 891c898039101fa49bacc1dd9d89345b, type: 3}

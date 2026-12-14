@@ -14,39 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentVersion: 1.01
   subtype: kitchenchaos
-  lastShownTimestamp: 1794491348
+  lastShownTimestamp: 1797244216
   lastUpdateResponse:
     version: 1.01
     versionUrl: https://unitycodemonkey.com
-  checkedLastUpdateTimestamp: 1794491348
+  checkedLastUpdateTimestamp: 1797244216
   lastQOTDResponse:
-    questionId: 362
-    questionText: 'When would this code cause an error?
+    questionId: 365
+    questionText: 'What is the possible error in this code:
 
-      <p>Building closest
-      = null;</p>
+      <p>tickTimer +=
+      Time.deltaTime;</p>
 
-      <p>for (int i = 0; i &lt; instanceList.Count; i++) {</p>
+      <p>if (tickTimer &gt;= TICK_TIMER_MAX) {</p>
 
       <p>&nbsp;
-      &nbsp; if (Vector3.Distance(position, instanceList[i].GetPosition()) &lt; Vector3.Distance(position,
-      closest.GetPosition())) {</p>
+      &nbsp; tickTimer -= TICK_TIMER_MAX;</p>
 
-      <p>&nbsp; &nbsp; &nbsp; &nbsp; closest
-      = instanceList[i];</p>
+      <p>&nbsp; &nbsp; tick++;</p>
 
-      <p>&nbsp; &nbsp; }</p>
+      <p>&nbsp;
+      &nbsp; OnTickEvent(this, EventArgs.Empty);</p>
 
-      <p>}</p>
-
-      <p>return
-      closest;</p>'
-    answerA: When instanceList is empty
-    answerB: When instanceList has at least one element
-    answerC: When instanceList has exactly two elements
+      <p>}</p>'
+    answerA: None
+    answerB: NullReferenceException
+    answerC: 2 ticks at once
     answerD: 
     answerE: 
-  lastQotdTimestamp: 1794491348
+  lastQotdTimestamp: 1797244216
   lastDynamicHeaderResponse:
     topImageUrl: https://codemonkeyexternal.blob.core.windows.net/external/Misc/codeMonkeyEndOfSummerBundleOct26.png
     topText: Back for a limited time until the END OF SUMMER, 80% OFF all my Courses
@@ -54,19 +50,19 @@ MonoBehaviour:
     topLink: summerbundle
     bottomText: FREE Game Dev Insights every week straight to your inbox!
     bottomLink: gamedevreport
-  lastDynamicHeaderTimestamp: 1794491348
+  lastDynamicHeaderTimestamp: 1797244216
   websiteLatestMessage:
     text: <a href="https://cmonkey.co/freecourses">Check out all my FREE courses!
       Click here!</a>
-  websiteLatestMessageTimestamp: 1794491348
+  websiteLatestMessageTimestamp: 1797244216
   websiteLatestVideos:
     videos:
-    - youTubeId: dkIfY7svIpg
-      title: TOP 10 NEW Games, Made with Unity! (OCTOBER 2026)
-    - youTubeId: 6HsAEaBkpLg
-      title: How a PRO builds a Weapon System!
-    - youTubeId: HZjtgeSpmPU
-      title: Does Unity CANCEL their features?
-    - youTubeId: uYqLWurQqy0
-      title: BEST NEW Visual Assets to INSPIRE YOU! (OCTOBER 2026)
-  websiteLatestVideosTimestamp: 1794491348
+    - youTubeId: AhRVSVxt3rM
+      title: Astra 6.3 is AWESOME for AI Game Dev!
+    - youTubeId: rFCX-liiqVs
+      title: Unity 6.7 is AWESOME! (and the future is even better!)
+    - youTubeId: d9OVq0cPog8
+      title: AI slop is NOT the problem with Steam!
+    - youTubeId: HAmfeaEB2TE
+      title: TOP 10 NEW Games, Made with Unity! (NOVEMBER 2026)
+  websiteLatestVideosTimestamp: 1797244216
